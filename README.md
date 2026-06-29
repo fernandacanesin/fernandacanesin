@@ -1,109 +1,110 @@
-# Hi, I'm Fernanda Canesin 👋
+# Fernanda Almeida
 
-### Business Intelligence | Data Analytics | SQL | Databases | Java | Python | Power BI
+💡 Data Science | AI & Automation | Data Engineering | Prompt Engineering  
+📍 Brazil | 🌎 International mindset | 🚀 Building a global tech career  
 
-Welcome to my GitHub!
+---
 
-I'm building a career in Business Intelligence and Data Analytics by combining business understanding, analytical thinking, and technology to solve real-world problems.
+## 👩‍💻 About Me
 
-My professional background includes process improvement, operations, information analysis, and Artificial Intelligence evaluation. Today, I'm strengthening my technical expertise through structured learning and hands-on projects focused on data, analytics, and business intelligence.
+I am a multidisciplinary professional working at the intersection of **Data Science, Artificial Intelligence, and Systems**, with experience in prompt engineering, data analysis, process optimization, and technology-driven problem solving.
 
-This GitHub is more than a code repository—it's a record of my professional development, where every project represents another step toward becoming a better data professional.
+My background combines analytical thinking, structured logic, and real-world operational experience, which allows me to bridge the gap between data, systems, and business impact.
+
+Currently, I focus on building strong technical foundations in:
+- Data Structures & Algorithms
+- Databases (SQL & modeling)
+- Python for Data Science
+- Java fundamentals
+- AI systems and prompt engineering
+
+---
+
+## 🧠 Technical Skills
+
+**Data & Analytics**
+- SQL (queries, joins, modeling)
+- Data analysis and interpretation
+- Data modeling fundamentals (ER diagrams, relational structure)
+
+**Programming**
+- Python (data science applications)
+- Java (object-oriented fundamentals)
+- Logic and algorithmic thinking
+
+**AI & Automation**
+- Prompt Engineering (LLMs)
+- AI evaluation and response optimization
+- Workflow automation concepts
+
+**Tools**
+- Git & GitHub
+- Excel (advanced)
+- Jupyter / notebooks (learning stage)
+
+---
+
+## 📈 Current Learning Roadmap
+
+- Advanced SQL & database optimization
+- Data Engineering fundamentals
+- Python for machine learning
+- System design basics
+- Cloud fundamentals (AWS / GCP intro)
+
+---
+
+## 🧭 Professional Experience
+
+**Prompt Engineer | Outlier.ai (2024–present)**  
+- Evaluation and optimization of AI-generated responses  
+- Prompt design and refinement  
+- Quality analysis of model outputs  
+- Contribution to improving generative AI systems  
+
+**Shipper/Receiver | Aerospace Operations (APEX Group)**  
+- Operational logistics and process control  
+- Improvement initiative: developed a cardboard-based handling solution to prevent component damage  
+- Hands-on experience with precision workflows and safety standards  
+
+---
+
+## 🌍 International Experience
+
+- Business Management & Entrepreneurship — Oulton College Canada (2023/2024)  
+- Exposure to multicultural environments and business operations  
+- Development of communication and adaptability skills in global context  
 
 ---
 
 ## 🎯 Professional Focus
 
-My goal is to develop practical solutions that help organizations make better decisions through data.
+I am currently transitioning into **Data Science and AI Engineering**, focusing on building a strong technical foundation to work with:
 
-Current areas of focus include:
-
-- Business Intelligence
-- Data Analytics
-- SQL
-- Relational Databases
-- Data Visualization
-- Process Improvement
-- Artificial Intelligence
+- Data-driven systems
+- AI products
+- Intelligent automation
+- Scalable backend solutions
 
 ---
 
-## 🛠 Technical Skills
+## 🧩 Projects
 
-### Databases
-- SQL
-- Relational Databases
-- Database Modeling
+🚧 Currently building portfolio projects (coming soon)
 
-### Programming
-- Java
-- Python
-
-### Analytics
-- Power BI
-- Microsoft Excel
-
-### Development Tools
-- Git
-- GitHub
+Planned:
+- SQL data analysis projects
+- Python automation tools
+- AI prompt engineering case studies
+- GitHub portfolio showcase
 
 ---
 
-## 📚 Learning Roadmap
+## 📫 Contact
 
-I believe that strong professionals are built on solid foundations.
-
-My learning path follows a structured progression:
-
-- ✅ Programming Logic
-- ✅ Git & GitHub
-- ✅ Database Fundamentals
-- ✅ Relational Database Modeling
-- 🔄 Advanced SQL
-- 🔄 Java Development
-- 🔄 Python for Data Analysis
-- 🔄 Power BI
-- 🔄 ETL Fundamentals
-- 🔄 Data Warehousing
-- 🔄 Business Intelligence Projects
-
-Each new repository represents a practical milestone in this journey.
+- GitHub: github/fernandacanesin
+- Email: fvfcanesin@gmail.com
 
 ---
 
-## 📂 Portfolio
-
-This profile will grow through practical projects designed to reinforce technical knowledge and demonstrate real-world problem-solving.
-
-Planned projects include:
-
-- SQL business cases
-- Database design
-- Data modeling
-- Business Intelligence dashboards
-- Data analysis
-- Java applications
-- Python notebooks
-- Process improvement case studies
-
----
-
-## 💡 Professional Values
-
-I believe technology creates value when it helps people understand information, improve processes, and make better decisions.
-
-Continuous learning, curiosity, analytical thinking, and practical application are the principles that guide my professional development.
-
----
-
-## 📈 Current Mission
-
-Building a strong technical foundation in Business Intelligence and Data Analytics through continuous learning, practical experience, and consistent project development.
-
----
-
-## 📫 Connect with Me
-
-📧 **Email:** fvfcanesin@gmail.com
-
-💼 **LinkedIn:** www.linkedin.com/in/fernanda-canesin
+⭐ Always learning, always building.
